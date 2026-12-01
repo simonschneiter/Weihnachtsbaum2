@@ -5,3 +5,7 @@
 	(constraint diff_pair_uncoupled (max 1mm))
 	(condition "A.NetName == '/USB_N' && A.NetName == '/USB_P'")
 )
+(rule "Copper to hole clearance USB"
+	(constraint hole_clearance (min 0.001mm))
+	(condition "A.NetName == '/USB_CONN_D_N' && A.memberOfFootprint('M2')")
+)
