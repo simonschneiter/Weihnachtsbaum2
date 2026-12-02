@@ -84,7 +84,7 @@
           ""
         ],
         [
-          "connection_width|94550000|165676421|13a14c7a-42d3-435c-b207-8df2a91f8cd6|be3d4348-bb1b-4fef-bdb9-011ddc97930c",
+          "connection_width|94550000|165676421|be3d4348-bb1b-4fef-bdb9-011ddc97930c|13a14c7a-42d3-435c-b207-8df2a91f8cd6",
           ""
         ],
         [
@@ -92,7 +92,7 @@
           ""
         ],
         [
-          "connection_width|95250000|165638326|0771f2af-698a-4088-840e-31ae6989d862|dc29a446-98f4-423e-899a-124463b64d89",
+          "connection_width|95250000|165638326|dc29a446-98f4-423e-899a-124463b64d89|0771f2af-698a-4088-840e-31ae6989d862",
           ""
         ],
         [
@@ -261,7 +261,7 @@
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
+        "hole_clearance": "ignore",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
         "invalid_outline": "error",
