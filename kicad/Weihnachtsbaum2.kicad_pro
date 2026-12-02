@@ -88,11 +88,11 @@
           ""
         ],
         [
-          "connection_width|94553276|165676421|e54e224e-a7a5-44e6-a398-7c7e69ec3335|b6559f08-b1bb-4394-9385-ce51b82c6e2a",
+          "connection_width|94553276|165676421|b6559f08-b1bb-4394-9385-ce51b82c6e2a|e54e224e-a7a5-44e6-a398-7c7e69ec3335",
           ""
         ],
         [
-          "connection_width|95250000|165638326|dc29a446-98f4-423e-899a-124463b64d89|0771f2af-698a-4088-840e-31ae6989d862",
+          "connection_width|95250000|165638326|0771f2af-698a-4088-840e-31ae6989d862|dc29a446-98f4-423e-899a-124463b64d89",
           ""
         ],
         [
@@ -730,7 +730,7 @@
           "group_by": false,
           "label": "Reference",
           "name": "Reference",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -788,7 +788,7 @@
         },
         {
           "group_by": false,
-          "label": "JLCPCB",
+          "label": "",
           "name": "JLCPCB",
           "show": false
         },
@@ -796,13 +796,13 @@
           "group_by": false,
           "label": "JLCPCB_PN",
           "name": "JLCPCB_PN",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "LCSC",
           "name": "LCSC",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -989,7 +989,7 @@
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
-      "sort_asc": false,
+      "sort_asc": true,
       "sort_field": "Footprint"
     },
     "bus_aliases": {},

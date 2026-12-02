@@ -216,6 +216,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 0 0 20)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cd38d9e-70bc-4ed8-bba2-ae14e37a1123")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/608ba9d5-b034-4395-8d34-2c16eebb7b66")
 		(sheetname "/")
@@ -866,7 +879,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22466347"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1788,7 +1801,7 @@
 				(pins "P" "N")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -13 -5)
@@ -3019,7 +3032,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42040978"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3719,6 +3732,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 50)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1176a30c-1ff3-4ab1-802e-76e8b2f94a72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/16799aaa-f657-4dc5-bcf2-d9eaa02fbbc6")
 		(sheetname "/")
@@ -3915,7 +3941,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 332)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3947,6 +3973,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d54798c3-da88-412d-9d30-303127787b7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 332)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9b4c4b0-62c0-415a-bba2-4f7cfde7c1df")
 			(effects
 				(font
 					(size 1 1)
@@ -4817,7 +4856,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C6582301"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6397,7 +6436,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 320)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6429,6 +6468,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cad5dc78-eb56-4ad8-862f-3fe270d92326")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 320)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c91a23db-0801-4dca-af50-6f295c49b080")
 			(effects
 				(font
 					(size 1 1)
@@ -6685,6 +6737,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "17643e9d-304c-4ad0-a0e8-8b6eaf43042b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7371898"
+			(at 0 0 320)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e48ffe3-31f7-4862-86ba-fd93c6c11758")
 			(effects
 				(font
 					(size 1 1)
@@ -7165,7 +7230,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 290)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7197,6 +7262,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "962f0224-e5eb-4875-91ff-014c9c404146")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 290)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd69d0dc-40c6-46f1-8083-b3095f77e3cf")
 			(effects
 				(font
 					(size 1 1)
@@ -7460,6 +7538,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "342391c5-5fe7-4b15-ab6f-e8b8706d4814")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ec992f62-943b-44b1-9b22-a18883d86558")
 		(sheetname "/")
@@ -7662,6 +7753,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fe8ace63-4764-4e6e-9273-b5d7f16dafb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91877193-79cd-473c-8a9f-82dfc5a3b326")
 			(effects
 				(font
 					(size 1 1)
@@ -8286,7 +8390,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 150)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8318,6 +8422,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "38e5ba53-6562-46cb-83b6-6af3010b62d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 150)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36075c6b-037d-4c5a-955b-bd32a510ed06")
 			(effects
 				(font
 					(size 1 1)
@@ -9590,7 +9707,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 306)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9622,6 +9739,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bb1ab871-c6ab-4018-9e25-c74decf5b6bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 306)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56c3444e-ab26-46b2-99b9-5fa4d5f87ca5")
 			(effects
 				(font
 					(size 1 1)
@@ -9892,6 +10022,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 0 0 70)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f05895d2-83f1-4581-8160-fa7e5e155cb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/b59f385d-de9a-4d9c-8e10-6fb830d86cab")
 		(sheetname "/")
@@ -10141,6 +10284,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "379085b4-3c59-42ae-94ba-f7cf360c75af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7371898"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d01366b2-0ced-4832-adcd-85e612a43d23")
 			(effects
 				(font
 					(size 1 1)
@@ -11150,7 +11306,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 326)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11182,6 +11338,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06adc1c0-2d63-41e5-bb98-553870d2c8e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 326)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "789f2497-5049-44fa-8b43-5c61bbd9f972")
 			(effects
 				(font
 					(size 1 1)
@@ -11866,6 +12035,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "015796da-656c-4d7e-80ac-4cb1e6f79396")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/373fa050-3c50-4405-a5ae-c1038b6b8861")
 		(sheetname "/")
@@ -12062,7 +12244,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 331)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12094,6 +12276,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "de69f513-c261-4b44-8a04-64e445a0de74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 331)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06718d69-d248-4112-9163-36af0bfcb4b9")
 			(effects
 				(font
 					(size 1 1)
@@ -12498,6 +12693,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "efc91bf5-2b0c-4111-8da4-70d2438e3c86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 40)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f63902c3-d642-4711-88f6-e60ecd2739f2")
 			(effects
 				(font
 					(size 1 1)
@@ -13155,7 +13363,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22935"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13488,6 +13696,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 22)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f7771b1-2adf-4ee2-9ea1-d73b4e9f3d0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f6d4724d-e749-4512-a3c7-73de135f9473")
 		(sheetname "/")
@@ -13769,6 +13990,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dce7ba56-47f3-43ac-9f58-f2067b2caafb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2969989"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1a1a67b-3265-4ed3-871f-3e7b2bbbfd16")
 			(effects
 				(font
 					(size 1 1)
@@ -14689,7 +14923,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C920173"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15353,6 +15587,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 15)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46a23e3a-089c-48a6-8c67-96daa3cafb4b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d0372395-0321-473b-bc62-de967a598475")
 		(sheetname "/")
@@ -15549,7 +15796,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 217)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15581,6 +15828,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97bd63ec-a517-4978-9970-1af3c2fb2ae3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 217)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d43469d-37ab-4569-9a44-c51380544d5a")
 			(effects
 				(font
 					(size 1 1)
@@ -16610,6 +16870,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e87ed3d8-a79a-459a-88c7-df83c777b179")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/4445d7f9-2ca2-4e1c-a061-2e607c578fb2")
 		(sheetname "/")
@@ -16819,6 +17092,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "68004211-098b-4c83-a77e-b8b9c3dfe6fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f602331-fb86-4da4-80e4-9a5bd8a38521")
 			(effects
 				(font
 					(size 1 1)
@@ -17089,6 +17375,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 165)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48d2cc52-26a0-4d8b-abbf-5257ef79e6c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/62e26197-cbab-4818-bea4-afb0fb9d96f7")
 		(sheetname "/")
@@ -17217,15 +17516,16 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
+	(footprint "SLib:L_1212_3x3mm"
 		(layer "F.Cu")
 		(uuid "5999445d-2e1d-4e6a-8190-8fb017681bf1")
-		(at 128.8 176.7 -90)
-		(descr "Inductor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
-		(tags "inductor handsolder")
+		(at 128.6 176.7 -90)
+		(descr "LED SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+		(tags "LED")
 		(property "Reference" "L1"
 			(at 0 -2.28 270)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5f003b69-f6e8-41b1-9d11-c9ea7b54fda9")
 			(effects
 				(font
@@ -17245,7 +17545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/610/LBC3225T3R3MR_SS.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2849438.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17253,10 +17553,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "Inductor 3.3uH 1210"
+		(property "Description" "Inductor 3.3uH 1212 130mOhm"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -17264,14 +17565,16 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "PNLS3012-3R3M"
 			(at 0 0 270)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "091b7da3-ec8c-441f-9c6c-7f1171ea7bf9")
+			(uuid "487aaafb-68f5-4de9-8bb0-3a92dc988ed6")
 			(effects
 				(font
 					(size 1 1)
@@ -17279,12 +17582,12 @@
 				)
 			)
 		)
-		(property "MPN" "LBC3225T3R3MR"
+		(property "JLCPCB_PN" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e070a6c3-0841-47b8-b3f8-b8a2919bb8fb")
+			(uuid "811ba2ed-9c4c-4b0b-909c-db86d304282b")
 			(effects
 				(font
 					(size 1 1)
@@ -17292,12 +17595,12 @@
 				)
 			)
 		)
-		(property "Current" "820mA"
+		(property "Current" "1.05A"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec7898bf-a9cc-47da-9a13-9660b85ab363")
+			(uuid "d07a6b5b-b97e-419b-95ee-7e72334c806d")
 			(effects
 				(font
 					(size 1 1)
@@ -17305,12 +17608,12 @@
 				)
 			)
 		)
-		(property "DK_PN" "587-2429-1-ND"
+		(property "Digi-Key" "587-2429-1-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6a3716d-42f8-49c4-bfb7-678d1636426b")
+			(uuid "35a22688-852f-445f-bc5c-ffdb81e32182")
 			(effects
 				(font
 					(size 1 1)
@@ -17318,12 +17621,12 @@
 				)
 			)
 		)
-		(property "DK_URL" "https://www.digikey.ch/de/products/detail/taiyo-yuden/LBC3225T3R3MR/2230214"
+		(property "SupplierURL" "https://www.digikey.ch/de/products/detail/taiyo-yuden/LBC3225T3R3MR/2230214"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49d983fb-7c47-4cea-a78e-27f471f165ef")
+			(uuid "4484ae9b-413e-43b8-9410-8989793cdd0e")
 			(effects
 				(font
 					(size 1 1)
@@ -17336,7 +17639,33 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "373746e9-5003-43e3-81e5-a47005a9a6f6")
+			(uuid "cab99e56-9bff-427b-b3d0-e406a94fe152")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_PN" "587-2429-1-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c626b1ea-7f18-486b-ba24-d05aa8e7e7e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DK_URL" "https://www.digikey.ch/de/products/detail/taiyo-yuden/LBC3225T3R3MR/2230214"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32099c4a-6f43-43a6-89e5-9d04ef04b4db")
 			(effects
 				(font
 					(size 1 1)
@@ -17349,7 +17678,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0dbc5737-7544-481f-8587-d16cfa4e5f60")
+			(uuid "40289f78-ee66-44f8-9d05-61c60f2cd03a")
 			(effects
 				(font
 					(size 1 1)
@@ -17357,12 +17686,12 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C26083"
+		(property "LCSC" "C2849438"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "619edf79-05b2-40ef-a66c-85483878b134")
+			(uuid "6b0bd507-5517-48c9-9006-aaf6b694e7ef")
 			(effects
 				(font
 					(size 1 1)
@@ -17370,51 +17699,12 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "MF" "DMBJ"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dac038ec-07d7-4f0e-a2cd-d049ca89c7c0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "07e99427-39b2-4b78-bfce-655ab870568b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MF" "Taiyo Yuden"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dc24ada6-725e-4953-adbf-65ce16a9c172")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6e7f9ade-8433-473d-8965-721ae4e2ddd0")
+			(uuid "363d40c2-ebaf-4554-8601-b668fccb3f86")
 			(effects
 				(font
 					(size 1 1)
@@ -17435,46 +17725,94 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.602064 1.36)
-			(end 0.602064 1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "baf03458-f206-45bc-90e0-8821f35b23d9")
-		)
-		(fp_line
-			(start -0.602064 -1.36)
-			(end 0.602064 -1.36)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "dec2c00b-de68-434d-b26b-96303ef4d649")
-		)
-		(fp_rect
-			(start -2.45 -1.58)
-			(end 2.45 1.58)
+			(start -1.8 1.4)
+			(end -1.8 -1.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.CrtYd")
-			(uuid "eefcf146-cea4-4407-bdb5-ae5ee3e74393")
+			(uuid "47bdbc44-b12d-4755-9597-cc0ff292dc14")
 		)
-		(fp_rect
-			(start -1.6 -1.25)
-			(end 1.6 1.25)
+		(fp_line
+			(start 1.8 1.4)
+			(end -1.8 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "568520f8-5aae-4088-bc15-5b32ea801a71")
+		)
+		(fp_line
+			(start -1.8 -1.4)
+			(end 1.8 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dec2c00b-de68-434d-b26b-96303ef4d649")
+		)
+		(fp_line
+			(start 1.8 -1.4)
+			(end 1.8 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7cf5222f-ab74-40e4-b094-3a614d21812a")
+		)
+		(fp_line
+			(start -1.6 1.5)
+			(end 1.6 1.5)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.Fab")
-			(uuid "000e88c6-3cce-49ff-88d0-8873bca811b4")
+			(uuid "baf03458-f206-45bc-90e0-8821f35b23d9")
+		)
+		(fp_line
+			(start 1.6 1.5)
+			(end 1.6 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "959baec0-1647-43f8-b65f-3a87bb1e1450")
+		)
+		(fp_line
+			(start -1.6 -0.9)
+			(end -1.6 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c65ae3b-5daa-45bd-8835-2486a210ae38")
+		)
+		(fp_line
+			(start 1.6 -1.5)
+			(end -0.975 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "64f2b3c8-1801-44e4-be3a-59cefce49fc6")
+		)
+		(fp_line
+			(start -0.975 -1.5125)
+			(end -1.6 -0.8875)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "47d8cc1f-b2a1-40a3-8dd5-d816dae86e0a")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 270)
@@ -17488,20 +17826,20 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.4875 0 270)
-			(size 1.425 2.65)
+			(at -1.8 0 270)
+			(size 1.4 3.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.175439)
+			(roundrect_rratio 0.2)
 			(net "/SW")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "ca63a69a-d4bb-4dc1-9b86-65a9cd8796c1")
 		)
 		(pad "2" smd roundrect
-			(at 1.4875 0 270)
-			(size 1.425 2.65)
+			(at 1.8 0 270)
+			(size 1.4 3.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.175439)
+			(roundrect_rratio 0.2)
 			(net "3V0")
 			(pinfunction "2_2")
 			(pintype "passive")
@@ -17513,10 +17851,10 @@
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1 1 0.1001)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -18432,6 +18770,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 188)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2af76b1-23f5-49f9-be1b-3f9d0b932bb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/17b86933-933b-41c0-a59a-f2afcdbd9ddc")
 		(sheetname "/")
@@ -19207,6 +19558,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a8bd18aa-c147-4fa6-9a29-e30a66786849")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C111340"
+			(at 0 0 130)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74b4c384-7863-491e-b2b5-dd7f2686658b")
 			(effects
 				(font
 					(size 1 1)
@@ -21003,7 +21367,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 330)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21035,6 +21399,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0bc90c1-d342-4938-8124-31a9acdcac01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 330)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9695fff9-5764-42fa-82ea-fc0da4f8b132")
 			(effects
 				(font
 					(size 1 1)
@@ -21245,7 +21622,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 151)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21277,6 +21654,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a7b666cf-fd6a-4083-af58-c1285ee6827e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 151)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70e1b727-f599-4192-a6e4-a9fa9f3f6f10")
 			(effects
 				(font
 					(size 1 1)
@@ -21487,7 +21877,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 28)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21519,6 +21909,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb7a8bcc-635f-42b3-8b95-64ff9871dd91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 28)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb6b6d30-b235-4e83-a6b3-6b396b55c1c4")
 			(effects
 				(font
 					(size 1 1)
@@ -21780,7 +22183,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C76637"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22251,6 +22654,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8872e119-848c-47b8-9f91-85082c6625ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a8d1974e-31c4-4c8c-a1fe-230075c44b1f")
 		(sheetname "/")
@@ -22447,7 +22863,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 331)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22479,6 +22895,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2457c4ab-2843-49f3-b4e0-58607da51da9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 331)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a33b398-11bb-441a-998d-e9b5139cbad4")
 			(effects
 				(font
 					(size 1 1)
@@ -22702,6 +23131,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed53811f-ff77-4bf0-9b77-35e75118ae4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/20bb09f7-26fd-4df7-825e-d562234f7a40")
 		(sheetname "/")
@@ -22905,7 +23347,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 203)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22937,6 +23379,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "85143cfe-5956-405a-8c30-0924627441cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 203)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a588f687-be3e-4eb2-9bb8-c1f24d345f4d")
 			(effects
 				(font
 					(size 1 1)
@@ -23583,7 +24038,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 143)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23615,6 +24070,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13558754-f1e0-42b3-9c56-d7431cd716c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 143)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a8cae6a-4882-4dd6-bd7a-5373a21864a5")
 			(effects
 				(font
 					(size 1 1)
@@ -24328,7 +24796,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 155)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24360,6 +24828,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f55aaf59-3426-4644-8283-96f79df9701f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 155)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64e4c236-fb62-4711-9146-6e9e872512c7")
 			(effects
 				(font
 					(size 1 1)
@@ -24570,7 +25051,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 208)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24602,6 +25083,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5bb1001e-f6c3-4db5-82cc-46773f217025")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 208)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55795d19-091e-4de9-a940-f9d4d5a1666b")
 			(effects
 				(font
 					(size 1 1)
@@ -24825,6 +25319,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C23254"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "751f75b2-92b2-4d6d-830f-3b876bb34ed2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/f07e30c5-4e05-4f5b-93dc-4bae6129b538")
 		(sheetname "/")
@@ -25034,6 +25541,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "57cd6f16-82cf-4250-a6de-2f5ef368cc11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "965e4a7e-6426-423f-9d58-5eb7b65c4ff7")
 			(effects
 				(font
 					(size 1 1)
@@ -25560,6 +26080,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a92a84f-2b08-488d-b42c-fc71276e5390")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8b3c1fff-2bd5-4654-943d-6657f59a20fc")
 		(sheetname "/")
@@ -25756,7 +26289,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 31)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25788,6 +26321,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "91e6e155-a625-4ffc-9026-438762641cab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 31)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96a2efb1-5ff1-483d-b706-cd270d65ff9a")
 			(effects
 				(font
 					(size 1 1)
@@ -26058,6 +26604,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 110)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3b17e5f-9e5a-418e-9307-645db4a7a059")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d8b4017b-0038-4762-b04b-4030e0684b6e")
 		(sheetname "/")
@@ -26260,6 +26819,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "01fcf77b-3cf2-449c-8d54-7da27c263d47")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c6fd2a9-589d-4519-b4db-f85fca1d367e")
 			(effects
 				(font
 					(size 1 1)
@@ -26530,6 +27102,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 170)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "782ee1b5-ae2c-4f4a-8cf8-4156013575f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/993c69f0-5bf2-4127-9ea2-53cfc017d55d")
 		(sheetname "/")
@@ -26726,7 +27311,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 332)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26758,6 +27343,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "613ff917-30f0-42b0-8125-02d000369bcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 332)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ab089ee-63fb-4cc5-8ab9-cfff371960f8")
 			(effects
 				(font
 					(size 1 1)
@@ -26989,7 +27587,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 30)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27021,6 +27619,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5caf384e-91b8-46d9-aaf1-2365d4956079")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 30)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e81753d-c245-4adc-9ca5-93066e884e16")
 			(effects
 				(font
 					(size 1 1)
@@ -27480,6 +28091,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C116647"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80cd9b09-70eb-4f12-801d-db4211d75e91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1ef4408-47c3-45d7-8948-4fb9e576abed")
 		(sheetname "/")
 		(sheetfile "Weihnachtsbaum2.kicad_sch")
@@ -27844,6 +28468,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e78ef27-0c4b-4fdb-b03e-91380ea73bca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 200)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7b3c2b4-b3a4-4d05-b0a4-a49b1373d219")
 			(effects
 				(font
 					(size 1 1)
@@ -28528,6 +29165,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 340)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "104dc90d-016c-4821-8e8b-93491dd25bb6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/b1588af0-96f6-4f73-bc9b-6f72d5b54efe")
 		(sheetname "/")
@@ -28784,6 +29434,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 30)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02a4f588-8a77-42ee-a038-ea6e30310676")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3d40bfb4-d037-4259-b52a-15e9770290e8")
 		(sheetname "/")
@@ -29033,6 +29696,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ffdedb4-19af-4595-84d4-3a2c57fd7914")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 240)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e957a751-146f-4d10-bd30-e3194cfc1980")
 			(effects
 				(font
 					(size 1 1)
@@ -30064,7 +30740,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 200)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30096,6 +30772,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d4d50718-5b3c-4280-820e-871364344d80")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 200)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfb56b86-585e-4199-84bf-8117d55c1eaf")
 			(effects
 				(font
 					(size 1 1)
@@ -30306,7 +30995,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 213)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30338,6 +31027,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4a438c23-09d7-4fba-a577-4a65307d4019")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 213)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd1f460f-d613-4f54-932e-d6de2ff08fba")
 			(effects
 				(font
 					(size 1 1)
@@ -31000,6 +31702,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44bc824c-1951-4f78-b57a-ca4f6705657c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c2c6cd8c-581a-4a3e-bba8-203e9c25ef75")
 		(sheetname "/")
@@ -31648,6 +32363,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 320)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bbd611f-bd02-4b9e-9d76-2f4bc0f0f29d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/11ade0e1-7169-4e5d-9a4b-bc4dea2346c0")
 		(sheetname "/")
@@ -31844,7 +32572,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 143)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31876,6 +32604,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ec5950dc-77e7-4b66-8c46-aef63a083646")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 143)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8036c903-37aa-4290-a827-cbbc2f9a13e6")
 			(effects
 				(font
 					(size 1 1)
@@ -32086,7 +32827,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 331)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32118,6 +32859,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1de6ec8f-144b-4478-90ac-d9b2157920bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 331)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0c250ea-6a87-4f24-929c-169783c00abf")
 			(effects
 				(font
 					(size 1 1)
@@ -32334,6 +33088,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9c832c82-a2a6-4bd9-be89-1ce21a14455b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23254"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4828a6e8-4f3c-4c0a-9772-d149fb86a136")
 			(effects
 				(font
 					(size 1 1)
@@ -33458,6 +34225,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 345)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b543a8b-27a0-4101-a47c-48a4da846b86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/59f721e6-03f8-4b17-ba61-1b4b7cb92c86")
 		(sheetname "/")
@@ -33686,6 +34466,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2108a93-c92b-4646-bd11-7dec1a4c50a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 168)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa7bbff3-8ebc-4abf-b51a-1d2c88cab05e")
 			(effects
 				(font
 					(size 1 1)
@@ -34348,6 +35141,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe170aa5-9e3b-4459-9ea3-80282470ce51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ade7f8c9-d300-4d6b-8bb2-ef5c85f420c4")
 		(sheetname "/")
@@ -34957,7 +35763,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 340)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34989,6 +35795,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b9d03a5-ed52-46d9-9d58-48530c781b26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 340)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0aace42f-7915-4afc-9882-d2c3a3f30964")
 			(effects
 				(font
 					(size 1 1)
@@ -35252,6 +36071,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2c217b0-1b08-4a8f-ab1e-7755528839ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/9a19977f-a672-41e9-808a-873c464cf877")
 		(sheetname "/")
@@ -35508,6 +36340,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 0 0 198)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ef8e51b-6bf1-4aad-a0f5-0c2ca7d9b5d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d20bdd17-e08a-49e1-8db9-7c8df12bf7f7")
 		(sheetname "/")
@@ -35704,7 +36549,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 348)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35736,6 +36581,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9ffdb43d-6a42-4be7-9dbb-222a31d394a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 348)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef9f8029-4c58-42b4-833b-a3eedf5ac387")
 			(effects
 				(font
 					(size 1 1)
@@ -36006,6 +36864,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 15)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5707b30c-a147-4fd0-ac2e-9cd96c37af50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1e3d7f7f-611c-4c2e-91c7-fbc3720e94c9")
 		(sheetname "/")
@@ -36254,7 +37125,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C96446"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36569,6 +37440,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 20)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3928e05c-875c-4d3b-b28a-9c05e094b0ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/9b9b53c1-3916-4416-8bfb-918eab593017")
 		(sheetname "/")
@@ -36814,7 +37698,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C76637"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37285,6 +38169,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 345)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4efa956b-2c74-4508-a1c2-a058fb674d91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/fdd34714-e69c-4245-ba94-8b7c33df94ed")
 		(sheetname "/")
@@ -37502,7 +38399,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37534,6 +38431,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2ca73085-bb4b-41ec-bd86-835ad0ad5d8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bf67fc3-342b-441c-beba-e876ddb512c3")
 			(effects
 				(font
 					(size 1 1)
@@ -37797,6 +38707,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 0 0 75)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2166249d-6879-4a9a-82e6-48eeda88d4dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/7deab93d-d819-4923-b419-ca4486f42cf6")
 		(sheetname "/")
@@ -38014,7 +38937,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 0 0 260)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38046,6 +38969,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2fab52b-8b51-4702-9f3b-ece543389c64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
+			(at 0 0 260)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc28a9e6-e357-4a6c-9cd5-d805d4cdca65")
 			(effects
 				(font
 					(size 1 1)
@@ -38255,6 +39191,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f0e0886a-544e-41ae-835c-aed1c8e4ed8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1671"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b03ab074-7b83-4ab1-8cf4-0141bee98387")
 			(effects
 				(font
 					(size 1 1)
@@ -38525,6 +39474,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 345)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a95b7a5-bc44-4da2-a178-e2d482136560")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2aaccae8-d136-40eb-9d56-c23659440dc0")
 		(sheetname "/")
@@ -38721,7 +39683,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 335)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38753,6 +39715,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d79daf31-1d7f-49bf-9466-0a2276233512")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 335)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b77a333-056c-4aea-9823-28d4c6fd6a96")
 			(effects
 				(font
 					(size 1 1)
@@ -39829,6 +40804,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 0 0 15)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3b1acb8-869a-48f0-87c2-a30ebbcb35e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8631b42a-0898-474e-82cd-60a4956f7a3a")
 		(sheetname "/")
@@ -40078,6 +41066,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "40f73bde-2ff0-4462-b0ff-591b97d2c679")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 160)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a032e9a-66d0-4bdf-9cc3-f19fbb162b12")
 			(effects
 				(font
 					(size 1 1)
@@ -40341,6 +41342,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 40)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6382081-cc63-4948-8a92-c4686ce6ae96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2c1d80f3-b70c-4d86-8745-2316df50071a")
 		(sheetname "/")
@@ -40597,6 +41611,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 0 0 67)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a84ca837-4136-487b-b6eb-5246d4a32b8c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/05cad7d9-49a3-4472-aee5-6e6331dda78b")
 		(sheetname "/")
@@ -40799,6 +41826,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da92df64-9ba5-43a5-94e2-5eeaa020115d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23186"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f4b4b66-b7ee-49d0-89d0-37abf93ff5fd")
 			(effects
 				(font
 					(size 1 1)
@@ -41015,6 +42055,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4ff99190-653e-4099-8dc2-c602a405cc0d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C23254"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f86ad305-0989-4cd6-ac8f-caf588a0319d")
 			(effects
 				(font
 					(size 1 1)
@@ -41264,6 +42317,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 152)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48b9ccab-ae34-4c0c-98db-da21bc4f90f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1f66e13a-e58d-4bb6-829d-36df60610c96")
 		(sheetname "/")
@@ -41467,7 +42533,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 206)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41499,6 +42565,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "abb818bd-903a-4389-b42d-81df29016418")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 206)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff0ba24b-d83f-4d47-84b9-9eb31f074218")
 			(effects
 				(font
 					(size 1 1)
@@ -41715,6 +42794,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "290424bc-801c-410d-ba48-e92d70b6e6b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1588"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d145280f-86c3-4793-adef-181f378a86ff")
 			(effects
 				(font
 					(size 1 1)
@@ -41985,6 +43077,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 0 0 60)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbb3d95b-935f-4060-8ab2-b080f4e07cde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/87574598-946b-4a72-977c-00a6d5c0ed50")
 		(sheetname "/")
@@ -42241,6 +43346,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1695b600-94d9-4519-b5cb-35de94fc7482")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/fde1a5f8-1f48-4fbf-a5ec-6a56730b94db")
 		(sheetname "/")
@@ -42490,6 +43608,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "84ee3a1f-99a6-4eea-ad41-d6abb9df40f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
+			(at 0 0 210)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7588e1fc-b8de-4b99-bde0-7e0591b3742a")
 			(effects
 				(font
 					(size 1 1)
@@ -43145,6 +44276,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 77)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b72029b9-194f-43bb-9d04-08f9337c4363")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ecf32828-0632-4091-a128-d08ea0ca1e8a")
 		(sheetname "/")
@@ -43347,6 +44491,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "077ba305-a338-4cf2-ab33-34b4b4ac6b5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3870afc5-e26c-4df6-b95a-591e13857848")
 			(effects
 				(font
 					(size 1 1)
@@ -43627,6 +44784,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "edc6c588-01cd-4cfd-b22e-15088081792b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c7472274-ad42-4b15-933b-ec347b08852e")
 		(sheetname "/")
@@ -43829,7 +45000,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 320)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43863,6 +45034,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6a82bba1-0e5c-4d1c-bc3f-9c964704a6aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 140)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "30ed3495-2a9e-47fd-9466-98f423e64d31")
 			(effects
 				(font
 					(size 1 1)
@@ -45019,6 +46204,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d08d3413-6591-4660-b831-fbba072e4862")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 280)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e3aa935-30e6-43ec-b715-89c045c93443")
 			(effects
 				(font
 					(size 1 1)
@@ -51303,7 +52502,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 0 0 299)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -51337,6 +52536,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "151b2b7b-04f8-4288-a0dc-21b3f1d98732")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 119)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac7c99eb-617a-4771-a658-15217dc200ba")
 			(effects
 				(font
 					(size 1 1)
@@ -51611,6 +52824,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "97c1d6ee-ecf8-460f-9980-e8b02af25f5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2977076"
+			(at 0 0 257)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6ba251cf-9495-4b1b-8aa8-94006343abe6")
 			(effects
 				(font
 					(size 1 1)
@@ -54092,6 +55319,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 0 0 170)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9c5dce0f-8ce2-4518-ba43-3898ff711ed4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/bab2935d-3090-432b-95a1-a987e64da2f8")
 		(sheetname "/")
@@ -54800,6 +56041,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 0 0 40)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "11fcc1af-3f22-44d6-b727-84fc97817f77")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/9ac136c8-8540-4c9f-a121-1f1d80052618")
 		(sheetname "/")
@@ -55500,6 +56755,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "36d61c59-0ab4-4d37-9097-faaacb12c046")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2287"
+			(at 0 0 160)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8ff394b0-5f6d-45bc-ba12-ddeb08436a1b")
 			(effects
 				(font
 					(size 1 1)
@@ -57239,6 +58508,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a59fec21-1e61-494d-9d93-0a0d9a1e3fda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 0 0 200)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e1ad612-97f7-4de6-8675-92bffa4eef65")
 			(effects
 				(font
 					(size 1 1)
@@ -126947,12 +128230,12 @@
 		(uuid "48d9cef9-24d7-4117-a6cc-946469d582ae")
 	)
 	(segment
-		(start 126.7 178.2)
-		(end 126.1 178.8)
+		(start 92.15 178.8)
+		(end 91 177.65)
 		(width 1)
 		(layer "F.Cu")
 		(net "3V0")
-		(uuid "00664976-8288-40dc-a0c6-f68e0b1c2d68")
+		(uuid "0390c399-2a39-4765-891d-4c1972b31d9a")
 	)
 	(segment
 		(start 136.54 178.48)
@@ -126961,6 +128244,14 @@
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "0670a0cd-7765-46ad-9143-d7b3b1ea96f7")
+	)
+	(segment
+		(start 126.1 178.8)
+		(end 92.15 178.8)
+		(width 1)
+		(layer "F.Cu")
+		(net "3V0")
+		(uuid "0a7d2d8a-7eca-423a-81d0-022e5c0729ab")
 	)
 	(segment
 		(start 101.291196 150.801688)
@@ -126987,12 +128278,28 @@
 		(uuid "192782de-ef2b-452d-ae0b-21a384d9e2ec")
 	)
 	(segment
+		(start 130.5 178.2)
+		(end 130.2 178.5)
+		(width 1)
+		(layer "F.Cu")
+		(net "3V0")
+		(uuid "1d97c680-50dd-4d20-b637-97d1fba4da0c")
+	)
+	(segment
 		(start 101.667767 89.067767)
 		(end 105.434315 92.834315)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "23dcd983-23ee-4836-aec2-02e96fcdd814")
+	)
+	(segment
+		(start 91 177.65)
+		(end 91 175)
+		(width 1)
+		(layer "F.Cu")
+		(net "3V0")
+		(uuid "268c20c5-7951-4a11-b1f6-c4efd397c6b7")
 	)
 	(segment
 		(start 94.7 160.4)
@@ -127033,14 +128340,6 @@
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "3b879893-5fb8-4c8c-a952-7d712da7cb01")
-	)
-	(segment
-		(start 92.15 178.8)
-		(end 91 177.65)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V0")
-		(uuid "3e2241ee-041e-44c8-a46c-2a1304688a9e")
 	)
 	(segment
 		(start 76.905 159.775)
@@ -127235,14 +128534,6 @@
 		(uuid "920f3ba0-1a61-4b1a-b9fa-1f8d1eea388a")
 	)
 	(segment
-		(start 130.5 178.2)
-		(end 126.7 178.2)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V0")
-		(uuid "9406b7ca-7957-4402-b277-061460fa96ee")
-	)
-	(segment
 		(start 136.5 178.52)
 		(end 136.12 178.9)
 		(width 0.35)
@@ -127281,14 +128572,6 @@
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "9c9677cc-da9a-46cb-809e-59b93e1d8cb7")
-	)
-	(segment
-		(start 126.1 178.8)
-		(end 92.15 178.8)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V0")
-		(uuid "9f281e9b-209c-4344-b0fe-db88ecb897c5")
 	)
 	(segment
 		(start 109.434316 160.2)
@@ -127353,6 +128636,14 @@
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "cd0babf0-7eda-420b-ae27-4be496f0a137")
+	)
+	(segment
+		(start 126.4 178.5)
+		(end 126.1 178.8)
+		(width 1)
+		(layer "F.Cu")
+		(net "3V0")
+		(uuid "cf12cc3c-b251-4cb5-987a-2b9911316120")
 	)
 	(segment
 		(start 87.305 160.325)
@@ -127435,20 +128726,20 @@
 		(uuid "edf42f91-24d1-4d12-b878-66a098e7f27a")
 	)
 	(segment
-		(start 91 177.65)
-		(end 91 175)
-		(width 1)
-		(layer "F.Cu")
-		(net "3V0")
-		(uuid "f8d12f00-46d5-45fa-9194-3c7fd5ab5aa2")
-	)
-	(segment
 		(start 110.7 160.8)
 		(end 110.57071 160.67071)
 		(width 0.4)
 		(layer "F.Cu")
 		(net "3V0")
 		(uuid "fa4f8360-33fb-4a1e-832f-8a8c5f8b0489")
+	)
+	(segment
+		(start 130.2 178.5)
+		(end 126.4 178.5)
+		(width 1)
+		(layer "F.Cu")
+		(net "3V0")
+		(uuid "fff49849-a419-4aba-80be-1becdeb38f7f")
 	)
 	(via
 		(at 101.95 144.05)
@@ -138171,11 +139462,19 @@
 				(xy 130.693106 170.505023) (xy 130.708104 170.509427) (xy 130.723094 170.519057) (xy 130.740175 170.524067)
 				(xy 130.766855 170.547172) (xy 130.768042 170.548541) (xy 130.795518 170.603402) (xy 130.797163 170.61096)
 				(xy 130.8 170.637331) (xy 130.8 173.538673) (xy 130.794976 173.573611) (xy 130.786704 173.60178)
-				(xy 130.764556 173.644304) (xy 130.447764 174.040292) (xy 130.422019 174.064434) (xy 130.402185 174.07831)
-				(xy 130.351962 174.098939) (xy 130.35096 174.09911) (xy 130.336515 174.100425) (xy 130.335969 174.10061)
-				(xy 130.335576 174.100511) (xy 130.331674 174.100867) (xy 127.25079 174.139989) (xy 127.250012 174.139993)
-				(xy 127.250003 174.139997) (xy 123.448931 177.911448) (xy 123.420593 177.932488) (xy 123.397388 177.945041)
-				(xy 123.338344 177.959977) (xy 95.115742 177.950022) (xy 95.080808 177.944987) (xy 95.054466 177.937242)
+				(xy 130.764556 173.644304) (xy 130.478814 174.001478) (xy 130.478814 174.00148) (xy 130.453068 174.025622)
+				(xy 130.440257 174.034585) (xy 130.374043 174.056887) (xy 130.374037 174.056887) (xy 130.371559 174.056984)
+				(xy 130.312719 174.044714) (xy 130.306792 174.041848) (xy 130.285286 174.028589) (xy 130.212757 173.972934)
+				(xy 130.211703 173.972375) (xy 130.208697 173.971252) (xy 130.150736 173.947245) (xy 130.083745 173.919496)
+				(xy 130.08374 173.919494) (xy 130.071544 173.914443) (xy 130.071542 173.914442) (xy 130.071541 173.914442)
+				(xy 130.056092 173.912408) (xy 129.958054 173.8995) (xy 129.958047 173.8995) (xy 127.241951 173.8995)
+				(xy 127.241949 173.8995) (xy 127.128473 173.914437) (xy 127.12847 173.914438) (xy 127.128458 173.914441)
+				(xy 126.991316 173.971247) (xy 126.988296 173.972374) (xy 126.987241 173.972934) (xy 126.865981 174.065981)
+				(xy 126.772934 174.187241) (xy 126.772374 174.188296) (xy 126.771247 174.191316) (xy 126.714442 174.328455)
+				(xy 126.6995 174.441938) (xy 126.6995 174.616732) (xy 126.699499 174.616733) (xy 126.6995 174.616734)
+				(xy 126.694477 174.651668) (xy 126.687089 174.676828) (xy 126.65545 174.729916) (xy 123.448931 177.911448)
+				(xy 123.420593 177.932488) (xy 123.397388 177.945041) (xy 123.338344 177.959977) (xy 95.115742 177.950022)
+				(xy 95.115741 177.950021) (xy 95.115741 177.950022) (xy 95.080808 177.944987) (xy 95.054466 177.937242)
 				(xy 95.006033 177.91003) (xy 94.255519 177.227744) (xy 94.233052 177.200534) (xy 94.227163 177.190872)
 				(xy 94.209079 177.123387) (xy 94.230352 177.056835) (xy 94.284224 177.01235) (xy 94.289707 177.010003)
 				(xy 94.338499 177) (xy 94.65 177) (xy 95.15 177) (xy 95.947828 177) (xy 95.947836 177) (xy 95.947847 176.999999)

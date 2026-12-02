@@ -1715,293 +1715,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SLib:LBC3225T3R3MR"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L1"
-				(at 6.858 1.27 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "3.3uH"
-				(at 4.572 -0.508 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "SLib:L_1210_3225_INBOARD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/610/LBC3225T3R3MR_SS.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Inductor 3.3uH 1210"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "LBC3225T3R3MR"
-				(at 2.3229 -4.2704 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Current" "820mA"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DK_PN" "587-2429-1-ND"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DK_URL" "https://www.digikey.ch/de/products/detail/taiyo-yuden/LBC3225T3R3MR/2230214"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ESR" "95mOhm"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Category" "Inductor"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB_PN" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MF" "Taiyo Yuden"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LBC3225T3R3MR_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LBC3225T3R3MR_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SLib:LED_BIDIR_2PIN_EDGE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4211,6 +3924,271 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SLib:PNLS3012-3R3M"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L1"
+				(at 6.858 1.27 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.3uH"
+				(at 4.572 -0.508 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SLib:L_1210_3225_INBOARD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor 3.3uH 1212 130mOhm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PNLS3012-3R3M"
+				(at 2.3229 -4.2704 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current" "1.05A"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DK_PN" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DK_URL" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ESR" "95mOhm"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Category" "Inductor"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C2849438"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MF" "DMBJ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PNLS3012-3R3M_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PNLS3012-3R3M_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SLib:SKQGADE010"
 			(pin_names
 				(offset 1.016)
@@ -4276,7 +4254,7 @@
 					)
 				)
 			)
-			(property "JLCPCB_PN" "C116647"
+			(property "LCSC" "C116647"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -12913,17 +12891,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
-			(at 257.81 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MF" "Hubei KENTO Elec"
 			(at 257.81 109.22 0)
 			(hide yes)
@@ -12936,6 +12903,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 257.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12968,7 +12946,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13039,6 +13017,39 @@
 			)
 		)
 		(property "Stock" ""
+			(at 198.12 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52675991"
+			(at 198.12 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "CHONGTIAN"
+			(at 198.12 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CT-1608SUGC-P6"
 			(at 198.12 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -13184,6 +13195,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 257.81 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f1cee182-0c90-4883-b5ab-749b14763f20")
 		)
@@ -13296,7 +13318,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13367,6 +13389,39 @@
 			)
 		)
 		(property "Stock" ""
+			(at 264.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52675991"
+			(at 264.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "CHONGTIAN"
+			(at 264.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CT-1608SUGC-P6"
 			(at 264.16 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13457,7 +13512,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23186"
+		(property "Stock" ""
 			(at 60.96 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -13468,7 +13523,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23186"
 			(at 60.96 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -13640,7 +13695,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C6582301"
+		(property "LCSC" "C6582301"
 			(at 27.94 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -13941,7 +13996,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C76637"
+		(property "Stock" ""
 			(at 146.05 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -13952,7 +14007,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C76637"
 			(at 146.05 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -14264,6 +14319,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 264.16 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0b66fb0-29dd-48db-8894-ff37b4b3ad72")
 		)
@@ -14354,7 +14420,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -14387,6 +14453,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 237.49 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1fbe19d3-828b-472c-92a1-1d69d6dc40f0")
 		)
@@ -14408,7 +14485,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14673,6 +14750,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 203.2 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e80fb4fd-b9b0-4ddc-9f19-5f8eea241a83")
 		)
@@ -14694,7 +14782,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14778,7 +14866,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14862,7 +14950,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -15049,6 +15137,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 257.81 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "132d3637-f63a-431d-a2d0-c45e918a22f6")
 		)
@@ -15128,7 +15227,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C22935"
+		(property "Stock" ""
 			(at 142.24 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -15139,7 +15238,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C22935"
 			(at 142.24 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -15376,6 +15475,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 203.2 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac2cc1b1-1aa3-474d-ae18-258e78933392")
 		)
@@ -15600,7 +15710,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C42040978"
+		(property "LCSC" "C42040978"
 			(at 92.71 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15770,6 +15880,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 234.95 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1a08315a-0d18-4343-a05b-9fa19fe7158d")
 		)
@@ -15873,7 +15994,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 198.12 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15896,6 +16017,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 198.12 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 198.12 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15996,17 +16128,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
-			(at 237.49 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MF" "UNI-ROYAL(Uniroyal Elec)"
 			(at 237.49 109.22 90)
 			(hide yes)
@@ -16019,6 +16140,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -16111,7 +16243,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C14663"
+		(property "Stock" ""
 			(at 109.22 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -16122,7 +16254,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C14663"
 			(at 109.22 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -16236,7 +16368,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 234.95 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -16269,6 +16401,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2288"
+			(at 234.95 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "31f22777-4cf9-4f39-97dd-888f5341c1ae")
 		)
@@ -16285,7 +16428,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SLib:LBC3225T3R3MR")
+		(lib_id "SLib:PNLS3012-3R3M")
 		(at 116.84 160.02 90)
 		(unit 1)
 		(body_style 1)
@@ -16315,7 +16458,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1210_3225Metric_Pad1.42x2.65mm_HandSolder"
+		(property "Footprint" "SLib:L_1212_3x3mm"
 			(at 116.84 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16326,7 +16469,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/610/LBC3225T3R3MR_SS.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2849438.pdf"
 			(at 116.84 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16337,7 +16480,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor 3.3uH 1210"
+		(property "Description" "Inductor 3.3uH 1212 130mOhm"
 			(at 116.84 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -16348,7 +16491,7 @@
 				)
 			)
 		)
-		(property "MPN" "LBC3225T3R3MR"
+		(property "MPN" "PNLS3012-3R3M"
 			(at 121.1104 157.6971 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16358,7 +16501,7 @@
 				)
 			)
 		)
-		(property "Current" "820mA"
+		(property "Current" "1.05A"
 			(at 116.84 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -16413,7 +16556,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C26083"
+		(property "LCSC" "C2849438"
 			(at 116.84 160.02 90)
 			(hide yes)
 			(show_name no)
@@ -16424,41 +16567,8 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
-			(at 116.84 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 116.84 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MF" "Taiyo Yuden"
-			(at 116.84 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 116.84 160.02 90)
+		(property "MF" "DMBJ"
+			(at 116.84 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16681,6 +16791,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 228.6 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "43e6f8c1-4cb5-4edb-9fc5-507fbe6ef896")
 		)
@@ -16872,6 +16993,17 @@
 			)
 		)
 		(property "MPN" "MHT192ZWDT-CYAN"
+			(at 191.77 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C496822"
 			(at 191.77 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17512,7 +17644,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C21189"
+		(property "Stock" ""
 			(at 33.02 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -17523,7 +17655,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C21189"
 			(at 33.02 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -17648,6 +17780,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 228.6 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 228.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17783,6 +17926,17 @@
 			)
 		)
 		(property "MPN" "KT-0603Y"
+			(at 191.77 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2287"
 			(at 191.77 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18150,7 +18304,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -18173,6 +18327,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -18273,7 +18438,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -18296,6 +18461,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -18396,7 +18572,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 171.45 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -18419,6 +18595,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 171.45 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 171.45 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -18564,6 +18751,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 228.6 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c475a9d-9d43-47f4-acb3-0e221daab003")
 		)
@@ -18654,7 +18852,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 171.45 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -18677,6 +18875,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 171.45 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 171.45 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -18777,7 +18986,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -18800,6 +19009,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -18977,7 +19197,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -19000,6 +19220,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -19157,7 +19388,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2969989"
+		(property "LCSC" "C2969989"
 			(at 107.95 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -19461,7 +19692,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C21190"
+		(property "Stock" ""
 			(at 81.28 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -19472,7 +19703,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C21190"
 			(at 81.28 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -19739,7 +19970,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -19762,6 +19993,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -19862,7 +20104,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -19885,6 +20127,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -20008,7 +20261,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "55c1f387-1b12-48e5-9bb7-c582bb0f02cc")
 		(property "Reference" "BT1"
 			(at 21.336 132.842 90)
@@ -20346,7 +20599,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20524,6 +20777,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 198.12 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 198.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -20727,7 +20991,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 264.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20750,6 +21014,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 264.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 264.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -20875,6 +21150,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 234.95 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 234.95 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21087,6 +21373,17 @@
 			)
 		)
 		(property "MPN" "KT-0603O"
+			(at 257.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C111340"
 			(at 257.81 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21322,6 +21619,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 257.81 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4792d90e-82cd-4c3c-9d84-4447cbf79cb6")
 		)
@@ -21469,7 +21777,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C920173"
+		(property "Stock" ""
 			(at 60.96 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -21480,7 +21788,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C920173"
 			(at 60.96 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -21735,7 +22043,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -21758,6 +22066,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -21858,7 +22177,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 21.59 90)
 			(hide yes)
 			(show_name no)
@@ -21891,6 +22210,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 237.49 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "941c0717-063e-40ec-a5a3-b564b35127d8")
 		)
@@ -21912,7 +22242,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -21983,6 +22313,39 @@
 			)
 		)
 		(property "Stock" ""
+			(at 196.85 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52675991"
+			(at 196.85 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "CHONGTIAN"
+			(at 196.85 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CT-1608SUGC-P6"
 			(at 196.85 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -22172,7 +22535,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -22195,6 +22558,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 27.94 90)
 			(hide yes)
 			(show_name no)
@@ -22295,7 +22669,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -22318,6 +22692,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 92.71 90)
 			(hide yes)
 			(show_name no)
@@ -22497,7 +22882,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C1588"
+		(property "Stock" ""
 			(at 128.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -22508,7 +22893,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C1588"
 			(at 128.27 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -22810,6 +23195,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 264.16 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "198c36b4-6cb0-493c-8e05-ded2aa04cb86")
 		)
@@ -22990,7 +23386,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -23023,6 +23419,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 237.49 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "10b7503c-c3f4-4a98-9e7f-963f2d9e5582")
 		)
@@ -23044,7 +23451,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23286,7 +23693,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -23309,6 +23716,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -23609,6 +24027,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 196.85 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "33a8ae3c-42de-4a79-90b5-6df9c92adac3")
 		)
@@ -23699,7 +24128,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -23722,6 +24151,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -24001,17 +24441,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
-			(at 237.49 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MF" "UNI-ROYAL(Uniroyal Elec)"
 			(at 237.49 139.7 90)
 			(hide yes)
@@ -24024,6 +24453,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -24149,6 +24589,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UVC-04"
+			(at 264.16 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7371898"
 			(at 264.16 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -24472,7 +24923,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -24649,6 +25100,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 196.85 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 196.85 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -24917,7 +25379,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C96446"
+		(property "Stock" ""
 			(at 144.78 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -24928,7 +25390,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C96446"
 			(at 144.78 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -25065,6 +25527,17 @@
 			)
 		)
 		(property "MPN" "KT-0603R"
+			(at 198.12 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 198.12 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -25278,6 +25751,17 @@
 			)
 		)
 		(property "MPN" "KT-0603R"
+			(at 203.2 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 203.2 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -25534,7 +26018,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23254"
+		(property "Stock" ""
 			(at 119.38 127 0)
 			(hide yes)
 			(show_name no)
@@ -25545,7 +26029,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23254"
 			(at 119.38 127 0)
 			(hide yes)
 			(show_name no)
@@ -25635,7 +26119,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23254"
+		(property "Stock" ""
 			(at 135.89 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -25646,7 +26130,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23254"
 			(at 135.89 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -25678,7 +26162,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -25955,6 +26439,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2977076"
+			(at 257.81 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99e55271-d58a-484d-a97e-9b50d4079e06")
 		)
@@ -26081,6 +26576,17 @@
 			)
 		)
 		(property "MPN" "KT-0603R"
+			(at 264.16 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 264.16 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -26226,6 +26732,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 257.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "568bb263-7fe2-4a61-ba0d-06f01aabd519")
 		)
@@ -26340,6 +26857,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 196.85 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 196.85 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -26486,6 +27014,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 264.16 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a29bc828-f33c-4efb-a14b-7d3639fe70a1")
 		)
@@ -26576,7 +27115,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 171.45 21.59 90)
 			(hide yes)
 			(show_name no)
@@ -26599,6 +27138,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 171.45 21.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 171.45 21.59 90)
 			(hide yes)
 			(show_name no)
@@ -26865,7 +27415,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 257.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -26888,6 +27438,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 257.81 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 257.81 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -26988,7 +27549,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 171.45 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -27011,6 +27572,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 171.45 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 171.45 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -27214,7 +27786,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 264.16 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -27247,6 +27819,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2288"
+			(at 264.16 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "812fb498-9396-4dc1-92cc-6dd4312606da")
 		)
@@ -27268,7 +27851,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -27467,6 +28050,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 203.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13f4bc65-9cfc-4432-81b5-c67b3676c8b2")
 		)
@@ -27488,7 +28082,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -27572,7 +28166,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -27996,6 +28590,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 257.81 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5a3e0de0-efb4-43d7-8e8f-c6fa05eb4913")
 		)
@@ -28288,6 +28893,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3df1381d-9a48-4736-9f85-29449ff0061e")
 		)
@@ -28370,17 +28986,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C116647"
-			(at 99.06 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "DK_PN" "4809-SKQGADE010CT-ND"
 			(at 99.06 124.46 0)
 			(hide yes)
@@ -28447,7 +29052,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C116647"
 			(at 99.06 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -28832,6 +29437,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 234.95 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55abea89-97dc-40aa-9958-de5fb740640f")
 		)
@@ -28930,7 +29546,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -29118,6 +29734,17 @@
 			)
 		)
 		(property "MPN" "KT-0603O"
+			(at 228.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C111340"
 			(at 228.6 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -29420,6 +30047,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7371898"
+			(at 196.85 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "169ea102-e21c-4e4a-b777-871c240c6e72")
 		)
@@ -29501,7 +30139,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C76637"
+		(property "Stock" ""
 			(at 76.2 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -29512,7 +30150,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C76637"
 			(at 76.2 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -29637,6 +30275,17 @@
 			)
 		)
 		(property "MPN" "MHT192ZWDT-CYAN"
+			(at 228.6 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C496822"
 			(at 228.6 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29994,7 +30643,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -30017,6 +30666,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 115.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -30129,7 +30789,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 191.77 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -30152,6 +30812,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 191.77 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 191.77 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -30298,6 +30969,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 234.95 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "61c56709-53ec-4882-9ca0-f5b19ed39fd4")
 		)
@@ -30433,6 +31115,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C111340"
+			(at 191.77 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c16e854e-5802-46a8-b2b8-18fdd0d451a5")
 		)
@@ -30455,7 +31148,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -30526,6 +31219,39 @@
 			)
 		)
 		(property "Stock" ""
+			(at 264.16 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52675991"
+			(at 264.16 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MF" "CHONGTIAN"
+			(at 264.16 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CT-1608SUGC-P6"
 			(at 264.16 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -30672,6 +31398,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2287"
+			(at 264.16 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab913942-8c23-42f3-a30f-5865ae55c494")
 		)
@@ -30770,7 +31507,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -31058,6 +31795,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 191.77 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aad3e856-1ffd-4727-a376-6d40202196c6")
 		)
@@ -31138,7 +31886,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23186"
+		(property "Stock" ""
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -31149,7 +31897,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23186"
 			(at 52.07 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -31339,7 +32087,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 15.24 90)
 			(hide yes)
 			(show_name no)
@@ -31362,6 +32110,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 15.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 15.24 90)
 			(hide yes)
 			(show_name no)
@@ -31562,6 +32321,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1671"
+			(at 125.73 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c65127a-6df1-40b2-b8f9-5ea9cedad189")
 		)
@@ -31687,6 +32457,17 @@
 			)
 		)
 		(property "MPN" "KT-0603R"
+			(at 257.81 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 257.81 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -31876,7 +32657,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 237.49 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -31899,6 +32680,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -32168,7 +32960,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C14663"
+		(property "Stock" ""
 			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -32179,7 +32971,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C14663"
 			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -32292,7 +33084,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C2288"
+		(property "JLCPCB_PN" ""
 			(at 196.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -32315,6 +33107,17 @@
 			)
 		)
 		(property "MPN" "KT-0603B"
+			(at 196.85 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2288"
 			(at 196.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -32415,7 +33218,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -32438,6 +33241,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -32527,7 +33341,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23186"
+		(property "Stock" ""
 			(at 135.89 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -32538,7 +33352,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23186"
 			(at 135.89 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -32639,17 +33453,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
-			(at 237.49 121.92 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MF" "UNI-ROYAL(Uniroyal Elec)"
 			(at 237.49 121.92 90)
 			(hide yes)
@@ -32662,6 +33465,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 237.49 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 237.49 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -32693,7 +33507,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -32867,7 +33681,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -33012,7 +33826,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C14663"
+		(property "Stock" ""
 			(at 129.54 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -33023,7 +33837,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C14663"
 			(at 129.54 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -33201,7 +34015,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 176.53 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -33224,6 +34038,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 176.53 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 176.53 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -33324,7 +34149,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
+		(property "JLCPCB_PN" ""
 			(at 208.28 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -33347,6 +34172,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 208.28 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 208.28 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -33492,6 +34328,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 228.6 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fc3d4bc1-472f-4e0c-ad66-a1b62a1777e4")
 		)
@@ -33617,6 +34464,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C496822"
+			(at 234.95 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7eebdd77-c273-43ac-9767-96b98048620d")
 		)
@@ -33638,7 +34496,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -33780,7 +34638,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C23254"
+		(property "Stock" ""
 			(at 33.02 127 0)
 			(hide yes)
 			(show_name no)
@@ -33791,7 +34649,7 @@
 				)
 			)
 		)
-		(property "Stock" ""
+		(property "LCSC" "C23254"
 			(at 33.02 127 0)
 			(hide yes)
 			(show_name no)
@@ -33938,6 +34796,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 203.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "91bd5ac9-ee1b-4393-9443-1103519189b5")
 		)
@@ -34053,6 +34922,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UVC-04"
+			(at 198.12 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7371898"
 			(at 198.12 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -34250,7 +35130,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -34527,7 +35407,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22466347"
 			(at 67.31 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -34561,17 +35441,6 @@
 			)
 		)
 		(property "DK_URL" "https://www.digikey.ch/de/products/detail/good-ark-semiconductor/FS22N/18648440"
-			(at 67.31 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB_PN" "C22466347"
 			(at 67.31 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -34683,17 +35552,6 @@
 				)
 			)
 		)
-		(property "JLCPCB_PN" "C25087"
-			(at 171.45 15.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MF" "UNI-ROYAL(Uniroyal Elec)"
 			(at 171.45 15.24 90)
 			(hide yes)
@@ -34706,6 +35564,17 @@
 			)
 		)
 		(property "MPN" "0402WGF2000TCE"
+			(at 171.45 15.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
 			(at 171.45 15.24 90)
 			(hide yes)
 			(show_name no)
@@ -34826,7 +35695,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -35003,6 +35872,17 @@
 			)
 		)
 		(property "MPN" "XL-1608UPC-06"
+			(at 257.81 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2977076"
 			(at 257.81 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -35217,6 +36097,17 @@
 			)
 		)
 		(property "MPN" "MHT192ZWDT-CYAN"
+			(at 203.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C496822"
 			(at 203.2 106.68 0)
 			(hide yes)
 			(show_name no)

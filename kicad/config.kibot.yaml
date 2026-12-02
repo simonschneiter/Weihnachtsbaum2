@@ -3,6 +3,9 @@
 kibot:
   version: 1
 
+import:
+  - file: JLCPCB        # adds JLCPCB gerbers/drill zip, BOM and CPL outputs
+  
 # ---------------------------------------------------------------------------
 # Checks that run before any output is generated.
 # A failed ERC/DRC stops the run and makes the CI job fail.
