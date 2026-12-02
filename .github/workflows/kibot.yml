@@ -92,8 +92,8 @@ jobs:
         with:
           # All paths are relative to the repository root.
           config: kicad/config.kibot.yaml
-          schema: kicad/Weihnachtsbaum.kicad_sch   # top-level sheet
-          board:  kicad/Weihnachtsbaum.kicad_pcb
+          schema: kicad/Weihnachtsbaum2.kicad_sch   # top-level sheet
+          board:  kicad/Weihnachtsbaum2.kicad_pcb
           dir: output
 
       - name: Upload outputs
