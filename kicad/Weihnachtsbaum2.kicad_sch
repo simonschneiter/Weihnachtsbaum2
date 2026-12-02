@@ -7042,7 +7042,7 @@
 	(text_box "Ideas / To-Dos:\n"
 		(exclude_from_sim no)
 		(at 85.09 13.97 0)
-		(size 53.34 24.13)
+		(size 52.07 24.13)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
