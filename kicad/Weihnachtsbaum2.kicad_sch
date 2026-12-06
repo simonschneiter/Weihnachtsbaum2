@@ -7277,12 +7277,6 @@
 		(uuid "3f1bb5e4-368a-4232-b5b1-7b421f18c18d")
 	)
 	(junction
-		(at 33.02 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f59a951-15d6-4ad6-af13-c14c47970ffe")
-	)
-	(junction
 		(at 251.46 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7359,6 +7353,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62aa55d0-bd9c-407c-b32b-d8ee9df9fbb7")
+	)
+	(junction
+		(at 33.02 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6303a7fe-cc6f-469c-ac06-60f733e04c1c")
 	)
 	(junction
 		(at 207.01 134.62)
@@ -7547,6 +7547,12 @@
 		(uuid "9d8c8d9e-c560-4c2d-9d04-b4dcbc199be1")
 	)
 	(junction
+		(at 33.02 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a134137b-fbd0-46b4-8203-62009b39a690")
+	)
+	(junction
 		(at 193.04 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7581,12 +7587,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5274502-de8e-4119-9612-5478d4ecece7")
-	)
-	(junction
-		(at 33.02 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a761c937-349c-4fd2-84b8-ea5cf2c21e72")
 	)
 	(junction
 		(at 222.25 63.5)
@@ -14007,7 +14007,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76637"
+		(property "LCSC" "C45783"
 			(at 146.05 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -17575,107 +17575,6 @@
 			(project "Weihnachtsbaum2"
 				(path "/ad7bf2ae-63ab-42f6-9689-a50a8c837ddc"
 					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 33.02 119.38 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3460ae76-1acd-4a69-8b18-8c651922c330")
-		(property "Reference" "R39"
-			(at 28.956 118.364 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 28.956 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 34.798 119.38 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 33.02 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 33.02 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21189"
-			(at 33.02 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2a83454b-656d-4b2c-8542-83d734521f52")
-		)
-		(pin "1"
-			(uuid "9e22d095-273d-4eb6-93f2-6ffb846fcb93")
-		)
-		(instances
-			(project "Weihnachtsbaum2"
-				(path "/ad7bf2ae-63ab-42f6-9689-a50a8c837ddc"
-					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -28317,6 +28216,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 33.02 119.38 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa6ac5b8-80fe-4341-abb5-955ff1e11e7b")
+		(property "Reference" "R40"
+			(at 28.956 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "82k"
+			(at 28.956 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0603"
+			(at 34.798 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 33.02 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 33.02 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23254"
+			(at 33.02 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "61e8a074-084b-4ea6-a32c-cf780a5d400b")
+		)
+		(pin "1"
+			(uuid "2205f644-a937-41ec-9590-497a74397f3a")
+		)
+		(instances
+			(project "Weihnachtsbaum2"
+				(path "/ad7bf2ae-63ab-42f6-9689-a50a8c837ddc"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 88.9 105.41 0)
 		(unit 1)
@@ -29052,7 +29052,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C116647"
+		(property "LCSC" "C318884"
 			(at 99.06 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -30150,7 +30150,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C76637"
+		(property "LCSC" "C45783"
 			(at 76.2 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -33352,7 +33352,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C25810"
 			(at 135.89 173.99 0)
 			(hide yes)
 			(show_name no)
