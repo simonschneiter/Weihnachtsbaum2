@@ -993,7 +993,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -1044,7 +1044,7 @@
         "uuid": "ad7bf2ae-63ab-42f6-9689-a50a8c837ddc"
       }
     ],
-    "used_designators": "#PWR20,D1-16,D18-22,D31,D33-71,J38-39,J48-49,Q1,R19,R38-40",
+    "used_designators": "#PWR20,D1-16,D18-22,D31,D33-71,Q1,J38-39,J48-49,R19,R38-40",
     "variants": []
   },
   "sheets": [
