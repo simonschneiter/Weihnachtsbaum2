@@ -57,6 +57,30 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define SW1_Pin GPIO_PIN_8
+#define SW1_GPIO_Port GPIOB
+#define ARM5_A_Pin GPIO_PIN_0
+#define ARM5_A_GPIO_Port GPIOF
+#define ARM5_B_Pin GPIO_PIN_1
+#define ARM5_B_GPIO_Port GPIOF
+#define ARM1_A_Pin GPIO_PIN_0
+#define ARM1_A_GPIO_Port GPIOA
+#define ARM1_B_Pin GPIO_PIN_1
+#define ARM1_B_GPIO_Port GPIOA
+#define ARM2_A_Pin GPIO_PIN_2
+#define ARM2_A_GPIO_Port GPIOA
+#define ARM2_B_Pin GPIO_PIN_3
+#define ARM2_B_GPIO_Port GPIOA
+#define ARM3_A_Pin GPIO_PIN_4
+#define ARM3_A_GPIO_Port GPIOA
+#define ARM3_B_Pin GPIO_PIN_5
+#define ARM3_B_GPIO_Port GPIOA
+#define ARM4_A_Pin GPIO_PIN_6
+#define ARM4_A_GPIO_Port GPIOA
+#define ARM4_B_Pin GPIO_PIN_7
+#define ARM4_B_GPIO_Port GPIOA
+#define TOUCH_Pin GPIO_PIN_1
+#define TOUCH_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
